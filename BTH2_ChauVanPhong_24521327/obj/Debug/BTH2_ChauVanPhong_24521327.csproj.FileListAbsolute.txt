@@ -1,0 +1,8 @@
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan2\BTH2_ChauVanPhong_24521327\BTH2_ChauVanPhong_24521327\bin\Debug\BTH2_ChauVanPhong_24521327.exe.config
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan2\BTH2_ChauVanPhong_24521327\BTH2_ChauVanPhong_24521327\bin\Debug\BTH2_ChauVanPhong_24521327.exe
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan2\BTH2_ChauVanPhong_24521327\BTH2_ChauVanPhong_24521327\bin\Debug\BTH2_ChauVanPhong_24521327.pdb
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan2\BTH2_ChauVanPhong_24521327\BTH2_ChauVanPhong_24521327\obj\Debug\BTH2_ChauVanPhong_24521327.csproj.AssemblyReference.cache
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan2\BTH2_ChauVanPhong_24521327\BTH2_ChauVanPhong_24521327\obj\Debug\BTH2_ChauVanPhong_24521327.csproj.CoreCompileInputs.cache
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan2\BTH2_ChauVanPhong_24521327\BTH2_ChauVanPhong_24521327\obj\Debug\BTH2_ChauVanPhong_24521327.exe
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan2\BTH2_ChauVanPhong_24521327\BTH2_ChauVanPhong_24521327\obj\Debug\BTH2_ChauVanPhong_24521327.pdb
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan2\BTH2_ChauVanPhong_24521327\BTH2_ChauVanPhong_24521327\obj\Debug\BTH2_ChauVanPhong_24521327.exe.config
